@@ -1,4 +1,4 @@
-## Troubleshooting GCP Bootstrap Permission Denied Error
+## GCP Bootstrap Permission Denied Error
 
 **Applies To:** `gcp-bootstrap-template` (Go version)
 
