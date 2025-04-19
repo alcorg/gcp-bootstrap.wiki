@@ -1,9 +1,5 @@
 ## GCP Bootstrap Permission Denied Error
 
-**Applies To:** `gcp-bootstrap-template` (Go version)
-
-**Last Updated:** 2025-04-19
-
 ---
 
 ### Symptoms
