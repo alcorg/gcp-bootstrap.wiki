@@ -1,7 +1,5 @@
 ## GCP Bootstrap Permission Denied Error
 
----
-
 ### Symptoms
 
 When running the Go bootstrap program (`./gcp-bootstrap` or `go run .`), the execution fails early in the process, specifically during the project creation or description phase. The console output shows errors similar to:
